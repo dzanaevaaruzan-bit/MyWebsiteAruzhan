@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>О себе</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  color:white;
+  background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center/cover;
+}
+
+.overlay {
+  backdrop-filter: blur(12px);
+  background: rgba(0,0,0,0.5);
+  min-height:100vh;
+  padding:50px;
+  text-align:center;
+}
+
+h1 {
+  font-size:2.5em;
+}
+
+.card {
+  margin:30px auto;
+  padding:20px;
+  width:80%;
+  max-width:500px;
+  background: rgba(255,255,255,0.15);
+  border-radius:20px;
+  backdrop-filter: blur(10px);
+  transition:0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+nav a {
+  text-decoration:none;
+  color:white;
+  margin:10px;
+  padding:10px 20px;
+  border-radius:20px;
+  background: rgba(255,255,255,0.2);
+}
+
+</style>
+</head>
+
+<body>
+<div class="overlay">
+
+<h1>Обо мне 💫</h1>
+
+<nav>
+  <a href="index.html">Главная</a>
+  <a href="about.html">О себе</a>
+  <a href="contact.html">Контакты</a>
+</nav>
+
+<div class="card">
+  <p>Я студент APEC College. Люблю программирование, музыку и саморазвитие.</p>
+</div>
+
+<div class="card">
+  <p>Моя цель — стать успешным разработчиком и работать за границей 💻</p>
+</div>
+
+<div class="card">
+  <p>Сейчас изучаю HTML, CSS и улучшаю английский 🚀</p>
+</div>
+
+</div>
+</body>
+</html>
